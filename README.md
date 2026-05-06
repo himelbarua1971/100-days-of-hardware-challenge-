@@ -1,0 +1,1 @@
+this file creates a simple contrl algorithm where via a analog pin it tracks a voltage (Thermocouople output), whenever the values is higher than a referenece value it creates a PWM , and whene it is zero, the output is zero.
